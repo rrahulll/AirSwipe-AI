@@ -1,0 +1,11 @@
+opencv-python
+mediapipe
+pyautogui
+numpy
+pycaw
+screen-brightness-control
+SpeechRecognition
+pyttsx3
+Pillow
+Flask
+customtkinter
